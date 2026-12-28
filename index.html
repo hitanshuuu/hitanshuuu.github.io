@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hitanshu Singh</title>
-<meta name="description" content="Hitanshu Singh. Project Engineer at Reliance Industries Limited. Four years in Web3, now deep into AI. Open to conversations about data, finance and Web3.">
+<meta name="description" content="Hitanshu Singh. Project Engineer at Reliance Industries Limited. Four years in Web3. Open to conversations about data and Web3.">
 <meta property="og:title" content="Hitanshu Singh">
-<meta property="og:description" content="Project Engineer at Reliance Industries Limited · Web3 & Finance">
+<meta property="og:description" content="Project Engineer at Reliance Industries Limited · Web3 & Data">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230C0F14'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='27' fill='white' text-anchor='middle'%3EHS%3C/text%3E%3Ccircle cx='52' cy='40' r='4' fill='%23F2541B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,7 +118,7 @@ h2 { font-family: var(--f-display); font-stretch: 118%; font-weight: 700; font-s
 /* Focus tiles */
 .tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
 .tile { grid-column: span 2; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 6px; min-height: 212px; padding: 20px 22px 22px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
-.tile:nth-child(-n+2) { grid-column: span 3; }
+.tile:nth-child(-n+3) { grid-column: span 2; }
 .tile::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .25s; background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(var(--accent-rgb), .13), transparent 65%); }
 .tiles:hover .tile::after { opacity: 1; }
 .tile .l { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
@@ -126,9 +126,9 @@ h2 { font-family: var(--f-display); font-stretch: 118%; font-weight: 700; font-s
 .tile .t { font-size: 14.5px; color: var(--muted); max-width: 40ch; }
 .art { margin-top: auto; padding-top: 18px; }
 .a-nodes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; }
-.a-nodes li { display: flex; align-items: center; font-size: 13px; font-weight: 500; }
-.a-nodes li span { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); }
-.a-nodes li + li::before { content: ""; width: 18px; height: 1.5px; background: var(--accent); }
+.a-nodes li { display: flex; align-items: center; font-size: 12px; font-weight: 500; }
+.a-nodes li span { padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); }
+.a-nodes li + li::before { content: ""; width: 10px; height: 1.5px; background: var(--accent); }
 .a-chain { display: flex; align-items: center; }
 .a-chain li { width: 30px; height: 30px; border-radius: 8px; border: 1.5px solid var(--ink); opacity: .28; flex: none; }
 .a-chain li.link { width: 14px; height: 1.5px; border: 0; border-radius: 0; background: var(--ink); }
@@ -234,7 +234,7 @@ footer a:hover { color: var(--ink); }
 }
 
 @media (max-width: 860px) {
-  .tile, .tile:nth-child(-n+2) { grid-column: span 3; }
+  .tile, .tile:nth-child(-n+3) { grid-column: span 3; }
   .tile:last-child:nth-child(odd) { grid-column: span 6; }
   .yr { grid-template-columns: 110px minmax(0, 1fr); gap: 0 20px; }
   .yr .y { font-size: 36px; }
@@ -249,7 +249,7 @@ footer a:hover { color: var(--ink); }
   .nowbar { padding: 14px 24px 16px; }
   #field { -webkit-mask-image: linear-gradient(170deg, rgba(0,0,0,.1) 20%, #000 90%); mask-image: linear-gradient(170deg, rgba(0,0,0,.1) 20%, #000 90%); }
   main { gap: 76px; padding-top: 64px; }
-  .tile, .tile:nth-child(-n+2), .tile:last-child:nth-child(odd) { grid-column: span 6; min-height: 0; }
+  .tile, .tile:nth-child(-n+3), .tile:last-child:nth-child(odd) { grid-column: span 6; min-height: 0; }
   .cards { grid-template-columns: 1fr; }
   .viz { padding: 22px 18px; min-height: 0; }
   .vb { grid-template-columns: 94px minmax(0, 1fr) 24px; gap: 8px; font-size: 12.5px; }
@@ -265,6 +265,15 @@ footer a:hover { color: var(--ink); }
   .pillnav a { padding: 7px 10px; font-size: 13.5px; }
   .pillnav .home { display: none; }
 }
+.pts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.pts li { position: relative; padding-left: 16px; }
+.pts li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.bg { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.bgc { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; box-shadow: var(--shadow); }
+.bgc .l { font: 500 11.5px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.bgc ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.bgc li { font-size: 15px; line-height: 1.45; padding-left: 16px; position: relative; }
+.bgc li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
@@ -292,7 +301,7 @@ footer a:hover { color: var(--ink); }
    ===================================================================== */
 const SITE = {
   name: "Hitanshu Singh",
-  headline: "Project Engineer at <b>Reliance Industries Limited</b> · Web3 & Finance",
+  headline: "Project Engineer at <b>Reliance Industries Limited</b> · Web3 & Data",
   location: "Navi Mumbai, India",
   timezone: "Asia/Kolkata",
   email: "hitanshusingh050@gmail.com",
@@ -308,16 +317,15 @@ const SITE = {
   now: [
     "Project engineering at Reliance's New Energy Initiative",
     "Exploring client-side Solana development",
-    "Going deep on AI and mastering Claude",
-    "Trading, investing and tracking IPOs",
-    "Building at Dhandha School"
+    "Heading sales and marketing at Alta Living",
+    "Four years contributing to Web3 projects"
   ],
 
   // **double asterisks** = highlighted text. [text](https://url) = a link.
   about: [
     "I'm a project engineer at **Reliance Industries Limited**, on the **EPC Transmission** project management team at the New Energy Initiative. I work closely with engineering, procurement and project execution.",
-    "I've spent **four years in Web3 and Solana**, across DeFi, AI projects and airdrops. Right now I'm exploring **client-side Solana development**.",
-    "Alongside that, I'm going deep on **AI** and working to master Claude. I'm active in the **markets** across trading, investing and IPOs, and I'm a builder at **Dhandha School**."
+    "I've spent **four years in Web3**, contributing to projects across **wallets, DePIN, Layer 2 networks and DeFi** on several chains. Right now I'm exploring **client-side Solana development**.",
+    "Outside work, I'm part of a venture pod building **Alta Living**, a short-stay housing startup in Bengaluru, where I am **Head of Sales and Marketing**."
   ],
 
   // The tiles under About. The first two are wide. `art` is optional:
@@ -326,11 +334,9 @@ const SITE = {
   //   { type: "cursor", text: "claude" }          a typing prompt
   //   { type: "candles" }  or  { type: "blocks" } small icons
   focus: [
-    { label: "Work",    value: "Project Engineer", text: "EPC Transmission project management at the New Energy Initiative, Reliance Industries Limited.", art: { type: "nodes", items: ["Engineering", "Procurement", "Execution"] } },
-    { label: "Web3",    value: "4 years",          text: "In Web3 and Solana, across DeFi, AI projects and airdrops. Now exploring client-side Solana development.", art: { type: "chain", count: 4 } },
-    { label: "AI",      value: "Deep dive",        text: "Going deep on AI and working to master Claude.", art: { type: "cursor", text: "claude" } },
-    { label: "Markets", value: "Trading & investing", text: "A mix of trading, long-term investing and IPOs.", art: { type: "candles" } },
-    { label: "Builder", value: "Dhandha School",   text: "Part of the builder cohort.", art: { type: "blocks" } }
+    { label: "Full time", value: "Project Engineer", text: "EPC Transmission project management at the New Energy Initiative, Reliance Industries Limited.", art: { type: "nodes", items: ["Engineering", "Procurement", "Execution"] } },
+    { label: "Web3",    value: "4 years",          text: "Project contributions across wallets, DePIN, Layer 2s and DeFi, now exploring client-side Solana development.", art: { type: "chain", count: 4 } },
+    { label: "Venture", value: "Alta Living",    text: "Head of Sales and Marketing for a short-stay housing startup in Bengaluru.", art: { type: "blocks" } }
   ],
 
   // Newest first. status: "Shipped", "In progress", or "" to hide the pill.
@@ -341,11 +347,29 @@ const SITE = {
   //   neither: a dark tile showing `mark`
   projects: [
     {
+      title: "Alta Living: sales and marketing",
+      context: "Dhandha School for Builders · 2026",
+      summary: ["Head of sales and marketing for a Bengaluru short-stay housing venture, building its corporate housing pipeline from scratch", "Sales: wrote the outbound call script and a corporate call card, and built HR target lists for relocating-employee housing", "Merged two company lists into one target sheet scored on need, location, size, hiring and contact, and use Apollo to find the right HR and mobility contact at each company", "Researched competitors to sharpen how the venture is positioned", "Marketing: run the LinkedIn page, with a six-episode story series on a first month in Bengaluru, a market-data post and a cost-comparison carousel", "Plan the weekly Instagram content and script guest-story videos built around real customer experiences", "Set up the pod's lead tracking in a Slack CRM and a shared work tracker"],
+      metric: "The venture: 50+ homes across Bengaluru, 3,000+ guests hosted since 2022",
+      tags: ["B2B sales", "Outreach", "LinkedIn", "Instagram", "Apollo"],
+      status: "Ongoing", mark: "AL",
+      links: [{ label: "altaliving.in", url: "https://altaliving.in" }]
+    },
+    {
+      title: "Web3: project contributions",
+      context: "Web3 · 4 years",
+      summary: ["Four years contributing to early-stage Web3 projects as an early user and participant, across Ethereum and its Layer 2s, Solana, Sui, Aptos, TON and NEAR", "Wallets and connectivity: WalletConnect, the network that links wallets to apps, and HOT Wallet, a multichain wallet inside Telegram", "DePIN and AI data: Grass and Nodepay, networks where people share unused bandwidth to supply web data for AI", "Layer 2 networks: Ink (Kraken) and Soneium (Sony), both built on Optimism's OP Stack", "Social and consumer: Farcaster, a decentralised social protocol, and Notcoin, a Telegram game on TON", "DeFi and infrastructure: Hyperliquid, Momentum Finance, Walrus (decentralised storage) and LayerZero (cross-chain messaging)", "Comfortable with the practical side: DEXs and CEXs, wallets, KYC and fee costs", "Moving from user to builder: enrolled in a Web3 development cohort and working towards client-side Solana development"],
+      metric: "Projects: WalletConnect · HOT · Grass · Nodepay · Ink · Soneium · Farcaster · Notcoin · Hyperliquid · Walrus · LayerZero · Momentum · Layer3 · Vana · G3 Games",
+      tags: ["Wallets", "DePIN", "Layer 2", "DeFi", "Solana"],
+      status: "Ongoing", mark: "W3",
+      links: []
+    },
+    {
       title: "Instrument transformer standardisation",
-      context: "Siemens · 2026",
-      summary: "Analysed procurement data to see how much variety the business was buying, then proposed a three-tier framework so common requirements stop being treated as custom orders.",
+      context: "Siemens · Smart Infrastructure, Kalwa Works · 2026",
+      summary: ["Started by studying how current and potential transformers are designed and specified, so the data made engineering sense before analysing it", "Analysed multi-year SAP procurement records to see how much variety the business was buying and where requirements repeated", "Built a three-tier framework (standard product, controlled variant, custom) so common requirements stop being treated as one-off orders", "Aim: less variant sprawl, simpler purchasing and a stronger hand in bulk-pricing talks with vendors", "Presented the findings at mid-term and final evaluations and wrote the full internship report"],
       metric: "",
-      tags: ["Procurement data", "SAP", "Excel"],
+      tags: ["SAP", "Advanced Excel", "Data analysis", "Procurement", "Standardisation", "Technical reporting", "PowerPoint"],
       status: "Shipped", mark: "IT",
       visual: { type: "tiers", from: "One-off specs", items: ["Standard SKU", "Controlled variant", "Custom"] },
       links: []
@@ -353,9 +377,9 @@ const SITE = {
     {
       title: "Restaurant partner acquisition",
       context: "The Lonely Bag · 2025",
-      summary: "Part of a three-person team signing restaurants for a food-rescue startup. I brought in 8 of the partners and pitched the founder on a free first month instead of an upfront annual fee.",
+      summary: ["Part of a three-person business development team signing restaurants onto a food-rescue startup", "Spoke directly with restaurant owners and managers, from first pitch to sign-up", "Noticed in those conversations that the upfront annual fee was what stopped owners from joining", "Made the case to the founder for a free first month instead, which unlocked early sign-ups", "Tracked signed versus paid partners to see which conversations converted"],
       metric: "",
-      tags: ["Business development", "Pricing"],
+      tags: ["Business development", "Sales", "Pitching", "Negotiation", "Pricing", "Customer discovery"],
       status: "Shipped", mark: "LB",
       visual: {
         type: "bars",
@@ -369,12 +393,24 @@ const SITE = {
   // Newest first. current: true puts the entry under "Now" and highlights it.
   // mark = letters in the badge. kind = the small label on the right (optional).
   timeline: [
-    { when: "Sep 2026 – now", title: "Graduate Engineer Trainee, Project Management", org: "Reliance Industries Limited · EPC Transmission, New Energy Initiative (NEI)", note: "Project engineering role, working closely with engineering, procurement and project execution.", mark: "RIL", kind: "Work", current: true },
-    { when: "2026",        title: "System Engineer Intern", org: "Siemens Ltd. · Smart Infrastructure", note: "Instrument transformer standardisation using procurement data.", mark: "S", kind: "Internship" },
-    { when: "2026",        title: "B.Tech, Electrical Engineering", org: "Sardar Patel College of Engineering, Mumbai University", note: "", mark: "SP", kind: "Education" },
-    { when: "2025",        title: "Business Development Intern", org: "The Lonely Bag", note: "Signed restaurant partners for a food-rescue startup.", mark: "LB", kind: "Internship" },
-    { when: "2024 – 2025", title: "Finance Head, EESA", org: "Electrical Engineering Students' Association, SPCE", note: "", mark: "EE", kind: "Leadership" },
-    { when: "2024",        title: "Industrial Engineer Intern", org: "Reliance Industries Limited · Silvassa, Dadra and Nagar Haveli and Daman and Diu", note: "", mark: "RIL", kind: "Internship" }
+    { when: "Sep 2026 – now", title: "Graduate Engineer Trainee, Project Management", org: "Reliance Industries Limited · EPC Transmission, New Energy Initiative (NEI)", note: ["Coordinate engineering, procurement and execution across EPC contractors, OEMs and consultants on a utility-scale renewable power transmission project", "Track drawing approvals and pending documents so design work stays on schedule"], mark: "RIL", kind: "Full time", current: true },
+    { when: "Nov 2026 – now", title: "Head of Sales and Marketing, Alta Living", org: "Alta Living · short-stay housing venture, Bengaluru", note: ["Own sales and marketing for a short-stay housing venture: corporate outreach, target lists, competitor research", "Run the venture's LinkedIn and Instagram content"], mark: "AL", kind: "Venture", current: true },
+    { when: "2026",        title: "System Engineer Intern", org: "Siemens Ltd. · Smart Infrastructure", note: ["Analysed multi-year SAP procurement data to find unnecessary product variety", "Built a three-tier framework to standardise variants and support bulk purchasing"], mark: "SI", kind: "Internship" },
+    { when: "2026",        title: "B.Tech, Electrical Engineering", org: "Sardar Patel College of Engineering, Mumbai University", note: ["Electrical engineering fundamentals, including how electrical equipment is designed, specified and procured", "The base for my work today, coordinating engineering, procurement and execution on a power transmission project at Reliance"], mark: "SPCE", kind: "Education" },
+    { when: "2025",        title: "Business Development Intern", org: "The Lonely Bag · food-rescue startup", note: ["Worked in a small team signing restaurants for a food-rescue startup", "Spoke directly with restaurant owners to understand their concerns and convert them into partners", "Found that the upfront registration fee was the main barrier, and persuaded the founder to replace it with a free trial period"], mark: "LB", kind: "Internship" },
+    { when: "2024 – 2025", title: "Finance Head, EESA", org: "Electrical Engineering Students' Association, SPCE", note: ["Planned and tracked budgets for five-plus events", "Events ranged from a blood donation drive to AutoCAD and robotics workshops and the department trek"], mark: "EESA", kind: "Leadership" },
+    { when: "2024",        title: "Creatives Head, IEEE Student Branch", org: "IEEE Student Branch, SPCE", note: ["Organised and promoted an SQL seminar for 80+ students", "Co-led a hands-on C++ workshop"], mark: "IEEE", kind: "Leadership" },
+    { when: "2024",        title: "Industrial Engineer Intern", org: "Reliance Industries Limited · Silvassa, Dadra and Nagar Haveli and Daman and Diu", note: ["Supported plant operations through equipment inspections and parameter monitoring", "Prepared technical documentation for maintenance planning and safety compliance"], mark: "RIL", kind: "Internship" }
+  ],
+
+  // The "Skills" section. Each block is a heading plus a list of short items.
+  background: [
+    { label: "Tools",        items: ["Advanced Excel", "Power BI", "SAP (procurement data)", "PowerPoint"] },
+    { label: "Strengths",    items: ["EPC project coordination", "Vendor and consultant follow-up", "Data analysis", "Business development"] },
+    { label: "Certification", items: ["Statistics and Quantitative Methods · IIM Ahmedabad · Feb 2026"] },
+    { label: "Education",    items: ["B.Tech, Electrical Engineering · Sardar Patel College of Engineering (SPCE), University of Mumbai · 2022 – 2026", "Higher secondary, Computer Science · Nirmala Memorial Foundation College of Commerce & Science · 2020 – 2022", "Secondary · St Anne's High School · 2020"] },
+    { label: "Technical languages", items: ["C++", "Learning: JavaScript and Solana"] },
+    { label: "Outside work", items: ["Web3 and DeFi", "Cricket (featured in the Times of India for a U-16 district debut)", "Running, swimming, weight training"] }
   ],
 
   // Posts, analyses, write-ups. Leave [] and the section stays hidden.
@@ -382,11 +418,11 @@ const SITE = {
   writing: [],
 
   contact: {
-    lead: "Let's talk data, finance and Web3.",
-    text: "I'm open to conversations about data, finance, Web3 and AI. If you're building or thinking in these spaces, write to me."
+    lead: "Let's talk data and Web3.",
+    text: "I'm open to conversations about data and Web3. If you're building or thinking in these spaces, write to me."
   },
 
-  updated: "16 Nov 2026"
+  updated: "28 Dec 2026"
 };
 
 /* ===================== Rendering (no need to edit below) ===================== */
@@ -395,6 +431,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&l
 const rich = s => esc(s)
   .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
   .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+const pts = v => Array.isArray(v) ? `<ul class="pts">${v.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : esc(v);
 const ext = u => /^https?:\/\//.test(u);
 const blank = u => ext(u) ? ' target="_blank" rel="noopener"' : "";
 const a = l => `<a href="${esc(l.url)}"${blank(l.url)}>${esc(l.label)}${ext(l.url) ? " ↗" : ""}</a>`;
@@ -466,7 +503,7 @@ function card(p) {
   return `<article class="card">${viz(p)}<div class="cbody">
       <div class="top"><span class="ctx">${esc(p.context || "")}</span>${st}</div>
       <h3>${esc(p.title)}</h3>
-      ${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}
+      ${(Array.isArray(p.summary) ? p.summary.length : p.summary) ? `<div class="sum">${pts(p.summary)}</div>` : ""}
       ${p.metric ? `<div class="metric">${esc(p.metric)}</div>` : ""}
       ${tags}${links}</div></article>`;
 }
@@ -480,7 +517,7 @@ function timelineHtml(list) {
     groups[groups.length - 1].items.push(t);
   }
   const ev = t => `<li class="ev"><span class="badge" aria-hidden="true">${esc(t.mark || String(t.org || t.title).slice(0, 2).toUpperCase())}</span>
-      <div><h3>${esc(t.title)}</h3><div class="org">${esc(t.org)}</div>${t.note ? `<p class="note">${esc(t.note)}</p>` : ""}</div>
+      <div><h3>${esc(t.title)}</h3><div class="org">${esc(t.org)}</div>${(Array.isArray(t.note) ? t.note.length : t.note) ? `<div class="note">${pts(t.note)}</div>` : ""}</div>
       <div class="side"><span class="when">${esc(t.when)}</span>${t.kind ? `<span class="kind">${esc(t.kind)}</span>` : ""}</div></li>`;
   return `<div class="tl rv">${groups.map(g => `<div class="yr${g.key === "Now" ? " now" : ""}"><div class="y">${esc(g.key)}</div><ol>${g.items.map(ev).join("")}</ol></div>`).join("")}</div>`;
 }
@@ -504,6 +541,7 @@ function render() {
     (S.focus?.length ? `<div class="tiles rv" id="tiles">${S.focus.map(tile).join("")}</div>` : "")]);
   if (S.projects?.length) secs.push(["projects", "Projects", head("Projects", gh ? `<a href="${esc(gh.url)}" target="_blank" rel="noopener">More on GitHub ↗</a>` : "") + `<div class="cards rv">${S.projects.map(card).join("")}</div>`]);
   if (S.timeline?.length) secs.push(["timeline", "Timeline", head("Timeline") + timelineHtml(S.timeline)]);
+  if (S.background?.length) secs.push(["skills", "Skills", head("Skills & background") + `<div class="bg rv">${S.background.map(b => `<article class="bgc"><span class="l">${esc(b.label)}</span><ul>${b.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></article>`).join("")}</div>`]);
   if (S.writing?.length)  secs.push(["writing", "Writing", head("Writing") + `<div class="posts rv">${S.writing.map(post).join("")}</div>`]);
   secs.push(["contact", "Contact", `<div class="contact rv"><h2>${esc(S.contact.lead)}</h2><p>${esc(S.contact.text)}</p>
     <div class="addr"><code>${esc(S.email)}</code><button class="btn primary" id="copyBtn" type="button">Copy email</button>${socials(S)}</div></div>`]);
